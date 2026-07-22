@@ -4,17 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sanitär &amp; Bäder – Elektro Schaible GmbH Gechingen</title>
-<meta name="description" content="Badsanierung, Neubau und Wellnessbereiche – Elektro Schaible plant und gestaltet Ihr Traumbad nach Ihren individuellen Vorstellungen. Meisterbetrieb in Gechingen.">
+<meta name="description" content="Badsanierung, Neubau, Wellnessbereiche, Wasser- und Regenwasseraufbereitung – Elektro Schaible plant und gestaltet Ihr Traumbad. Meisterbetrieb in Gechingen.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0d36e0">
+<meta name="theme-color" content="#d40f14">
 <link rel="icon" href="img/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="nav solid" id="nav">
   <a class="brand" href="index.html" aria-label="Elektro Schaible Startseite">
-    <img src="img/mark.svg" alt="" class="mark" width="40" height="40">
+    <img src="img/mark.svg" alt="" class="mark" width="36" height="36">
     <span class="bname"><span class="e">elektro</span> <span class="s">Schaible</span><small>Elektro · Heizung · Sanitär</small></span>
   </a>
   <nav class="nav-links" id="navLinks" aria-label="Hauptnavigation">
@@ -33,71 +34,82 @@
 
 <main id="top">
 
-  <!-- PAGE-HERO -->
   <section class="page-hero">
     <div class="hero-bg ph" data-parallax="0.12">
-      <img src="img/sanitaer-hero.jpg" alt="Helles modernes Badezimmer mit Walk-in-Dusche" fetchpriority="high">
+      <img src="img/sanitaer-hero.jpg" data-slot="sanitaer-hero" alt="Helles modernes Badezimmer mit Walk-in-Dusche" fetchpriority="high">
     </div>
     <div class="hero-inner">
-      <span class="eyebrow on-dark reveal">Gewerk Sanitär</span>
-      <h1 class="reveal">Ihr Bad. Ihr Wellnessbereich.</h1>
-      <p class="hero-sub reveal">Ihre kreativen Ideen, unsere Vorschläge und die Expertise der Umsetzung – so entsteht ein Bad, das Sie jeden Tag genießen.</p>
+      <span class="eyebrow on-dark reveal">Gewerk 03 · Sanitär</span>
+      <h1>
+        <span class="line"><span>Ihr Bad. Ihr</span></span>
+        <span class="line"><span><span class="rot">Wellnessbereich.</span></span></span>
+      </h1>
+      <p class="hero-sub reveal" data-stagger="2">Ihre kreativen Ideen, unsere Vorschläge und die Expertise der Umsetzung – so entsteht ein Bad, das Sie jeden Tag genießen.</p>
     </div>
   </section>
 
-  <!-- LEISTUNGEN -->
-  <section class="services wrap">
+  <section class="svc-sec wrap">
     <div class="sec-head">
       <div>
         <span class="eyebrow reveal">Leistungen</span>
-        <h2 class="reveal">Vom Traumbad bis zum Kundendienst.</h2>
+        <h2 class="reveal">Vom Traumbad bis zur Wasseraufbereitung.</h2>
       </div>
       <p class="reveal">Beratung, Planung, Gestaltung und Ausführung – alles aus einer Hand.</p>
     </div>
 
-    <div class="svc-grid">
-      <article class="svc feature reveal">
-        <div class="svc-img ph"><img src="img/bad.jpg" alt="Modernes helles Traumbad" loading="lazy"></div>
-        <div class="svc-body">
-          <span class="svc-tag">Traumbad</span>
-          <h3>Badsanierung &amp; Neubau</h3>
-          <p>Egal ob Badsanierung oder Neubau – wir beraten Sie, planen und gestalten Ihr Traumbad nach Ihren individuellen Vorstellungen. Bis hin zum eigenen Wellnessbereich, den Sie nie mehr hergeben wollen.</p>
-          <ul><li>Beratung &amp; Planung</li><li>Komplettsanierung</li><li>Wellnessbereiche</li><li>Barrierefreie Bäder</li></ul>
-        </div>
-      </article>
-
-      <article class="svc reveal">
-        <div class="svc-img ph"><img src="img/flaechenheizung.jpg" alt="Warmes Badezimmer mit Fußbodenheizung" loading="lazy"></div>
-        <div class="svc-body">
-          <span class="svc-tag">Komfort</span>
-          <h3>Bad trifft Wärmetechnik</h3>
-          <p>Der Schaible-Vorteil: Bad, Heizung und Elektrik kommen aus einem Haus. Fußbodenheizung, Warmwasser und Licht sind von Anfang an mitgeplant – ohne Schnittstellen zwischen drei Firmen.</p>
-        </div>
-      </article>
-
-      <article class="svc reveal">
-        <div class="svc-img ph"><img src="img/handwerk.jpg" alt="Kundendienst durch das Schaible-Team" loading="lazy"></div>
-        <div class="svc-body">
-          <span class="svc-tag">Danach</span>
-          <h3>Kundendienst</h3>
-          <p>Auch nach der Fertigstellung sind wir für Sie da: Unser Kundendienst steht Ihnen jederzeit zur Verfügung – schnell und zuverlässig.</p>
-        </div>
-      </article>
+    <div class="svc-row reveal">
+      <span class="no">01</span>
+      <h3>Badsanierung &amp; Neubau</h3>
+      <p>Egal ob Sanierung oder Neubau – wir beraten, planen und gestalten Ihr Traumbad nach Ihren individuellen Vorstellungen. Bis hin zum eigenen Wellnessbereich.</p>
+      <ul><li>Planung</li><li>Komplettbad</li><li>Wellness</li></ul>
+    </div>
+    <div class="svc-row reveal">
+      <span class="no">02</span>
+      <h3>Bad trifft Wärmetechnik</h3>
+      <p>Der Schaible-Vorteil: Bad, Heizung und Elektrik kommen aus einem Haus. Fußbodenheizung, Warmwasser und Licht sind von Anfang an mitgeplant – ohne Schnittstellen zwischen drei Firmen.</p>
+      <ul><li>Fußbodenheizung</li><li>Warmwasser</li><li>Licht</li></ul>
+    </div>
+    <div class="svc-row reveal">
+      <span class="no">03</span>
+      <h3>Wasser- &amp; Regenwasseraufbereitung</h3>
+      <p>Sauberes Wasser im ganzen Haus und Regenwasser sinnvoll genutzt – geplant und installiert von unseren Sanitär-Fachleuten. Dazu Nass- und Trockenbohrungen.</p>
+      <ul><li>Wasseraufbereitung</li><li>Regenwasser</li><li>Bohrungen</li></ul>
+    </div>
+    <div class="svc-row reveal">
+      <span class="no">04</span>
+      <h3>Kundendienst</h3>
+      <p>Auch nach der Fertigstellung sind wir für Sie da: Unser Kundendienst steht Ihnen jederzeit zur Verfügung – im Heizungsbereich sogar rund um die Uhr.</p>
+      <ul><li>Service</li><li>24-h-Notdienst Heizung</li></ul>
     </div>
   </section>
 
-  <!-- CTA -->
+  <section class="feature wrap">
+    <div class="feature-grid">
+      <div class="f-copy">
+        <span class="eyebrow reveal">Referenz-Gefühl</span>
+        <h2 class="reveal">Ein Bad, das sich wie <span class="rot">Urlaub</span> anfühlt.</h2>
+        <p class="reveal">Mit einer Heizungsanlage vom Schaible-Team werden Sie nie baden gehen – mit einem Bad von uns umso lieber. Warmes Licht, Fußbodenheizung und durchdachte Details machen aus dem Badezimmer Ihren persönlichen Rückzugsort.</p>
+        <a href="kontakt.html" class="btn btn-red reveal">Traumbad planen
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="f-media ph reveal-img">
+        <img src="img/bad.jpg" data-slot="bad" alt="Elegantes modernes Badezimmer-Detail" loading="lazy">
+      </div>
+    </div>
+  </section>
+
   <section class="cta">
     <div class="cta-inner wrap">
       <div>
-        <h2 class="reveal">Lassen Sie uns Ihr Traumbad planen.</h2>
-        <p class="reveal">Mit einer Heizungsanlage vom Schaible-Team werden Sie nie baden gehen – mit einem Bad von uns umso lieber.</p>
+        <h2 class="reveal">Lassen Sie uns Ihr <span class="rot">Traumbad</span> planen.</h2>
+        <p class="reveal">Wir beraten Sie persönlich – im Betrieb, in der Ausstellung oder bei Ihnen zu Hause.</p>
       </div>
       <div class="cta-actions reveal">
-        <a href="kontakt.html" class="btn btn-primary">Beratung anfragen
+        <a href="kontakt.html" class="btn btn-red">Beratung anfragen
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a href="tel:+4970561234" class="btn btn-light">07056 1234</a>
+        <a href="tel:+4970561234" class="btn btn-outline-w">07056 1234</a>
       </div>
     </div>
   </section>
@@ -106,10 +118,10 @@
 
 <footer class="footer">
   <div class="wrap">
+    <div class="footer-mark"><span class="e">elektro</span> <span class="s">Schaible</span></div>
     <div class="footer-top">
       <div class="footer-brand">
-        <div class="fname">elektro <span class="s">SCHAIBLE</span> GmbH</div>
-        <p>Elektro, Heizung und Sanitär aus Gechingen – mit Schwerpunkt umweltfreundliche Energietechnik: Wärmepumpen, Photovoltaik, Solar und Pellets. Seit über 50 Jahren.</p>
+        <p>Haustechnik komplett aus einer Hand: Elektro, Wärme und Sanitär aus Gechingen – mit Schwerpunkt umweltfreundliche Energietechnik. Seit über 50 Jahren.</p>
       </div>
       <div class="footer-cols">
         <div class="footer-col">

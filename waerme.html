@@ -4,17 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wärme &amp; Energietechnik – Elektro Schaible GmbH Gechingen</title>
-<meta name="description" content="Wärmepumpen, Photovoltaik, Solarthermie, Pelletsheizungen und Flächenheizungen – umweltfreundliche Heiztechnik von Elektro Schaible in Gechingen. Teilnehmer am Fraunhofer-ISE-Feldtest.">
+<meta name="description" content="Wärmepumpen, Photovoltaik, Solarthermie, Pellets, BHKW und Flächenheizungen – umweltfreundliche Heiztechnik von Elektro Schaible in Gechingen. Fraunhofer-ISE-Feldtest, JAZ 4,63.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0d36e0">
+<meta name="theme-color" content="#d40f14">
 <link rel="icon" href="img/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="nav solid" id="nav">
   <a class="brand" href="index.html" aria-label="Elektro Schaible Startseite">
-    <img src="img/mark.svg" alt="" class="mark" width="40" height="40">
+    <img src="img/mark.svg" alt="" class="mark" width="36" height="36">
     <span class="bname"><span class="e">elektro</span> <span class="s">Schaible</span><small>Elektro · Heizung · Sanitär</small></span>
   </a>
   <nav class="nav-links" id="navLinks" aria-label="Hauptnavigation">
@@ -33,20 +34,21 @@
 
 <main id="top">
 
-  <!-- PAGE-HERO -->
   <section class="page-hero">
     <div class="hero-bg ph" data-parallax="0.12">
-      <img src="img/waerme-hero.jpg" alt="Wärmepumpe an einem modernen Wohnhaus im warmen Licht" fetchpriority="high">
+      <img src="img/waerme-hero.jpg" data-slot="waerme-hero" alt="Wärmepumpe an einem modernen Wohnhaus im warmen Licht" fetchpriority="high">
     </div>
     <div class="hero-inner">
-      <span class="eyebrow on-dark reveal">Gewerk Wärme</span>
-      <h1 class="reveal">Heizen mit Energie aus der Umwelt.</h1>
-      <p class="hero-sub reveal">Wärmepumpen, Solar, Photovoltaik und Pellets – effiziente Heizsysteme, die Umwelt und Geldbeutel schonen. Individuell auf Ihren Haushalt abgestimmt.</p>
+      <span class="eyebrow on-dark reveal">Gewerk 02 · Wärme</span>
+      <h1>
+        <span class="line"><span>Heizen mit Energie</span></span>
+        <span class="line"><span>aus der <span class="rot">Umwelt.</span></span></span>
+      </h1>
+      <p class="hero-sub reveal" data-stagger="2">Wärmepumpen, Solar, Photovoltaik, Pellets und BHKW – effiziente Heizsysteme, die Umwelt und Geldbeutel schonen. Individuell auf Ihren Haushalt abgestimmt.</p>
     </div>
   </section>
 
-  <!-- LEISTUNGEN -->
-  <section class="services wrap">
+  <section class="svc-sec wrap">
     <div class="sec-head">
       <div>
         <span class="eyebrow reveal">Leistungen</span>
@@ -55,40 +57,38 @@
       <p class="reveal">Von der Wärmequelle bis zur Flächenheizung – ein System aus einer Hand.</p>
     </div>
 
-    <div class="svc-grid">
-      <article class="svc feature reveal">
-        <div class="svc-img ph"><img src="img/waermepumpe.jpg" alt="Moderne Wärmepumpe im Technikraum" loading="lazy"></div>
-        <div class="svc-body">
-          <span class="svc-tag">Unser Steckenpferd</span>
-          <h3>Wärmepumpen</h3>
-          <p>Die Wärmepumpe bezieht rund 75 % ihrer Energie kostenlos aus der Umwelt und heizt ganz ohne Flamme – Wärme und Warmwasser rund um die Uhr, Sommer wie Winter. Preislich ist eine komfortable Anlage mit einer Ölheizung vergleichbar – für Neubau, Altbausanierung und Umrüster.</p>
-          <ul><li>Erdwärme (Sonden &amp; Kollektoren)</li><li>Grundwasser</li><li>Luft</li><li>Massiv-Absorber</li></ul>
-        </div>
-      </article>
-
-      <article class="svc reveal">
-        <div class="svc-img ph"><img src="img/solar.jpg" alt="Solaranlage auf einem Hausdach in der Abendsonne" loading="lazy"></div>
-        <div class="svc-body">
-          <span class="svc-tag">Sonnenenergie</span>
-          <h3>Photovoltaik &amp; Solarthermie</h3>
-          <p>Strom und Wärme direkt vom eigenen Dach: Wir planen und installieren Photovoltaik- und Solaranlagen – mit speziell ausgebildeten Solarteuren im Team.</p>
-          <ul><li>Photovoltaik</li><li>Solarthermie</li><li>Pelletsheizungen</li></ul>
-        </div>
-      </article>
-
-      <article class="svc reveal">
-        <div class="svc-img ph"><img src="img/flaechenheizung.jpg" alt="Fußbodenheizung während der Verlegung" loading="lazy"></div>
-        <div class="svc-body">
-          <span class="svc-tag">Behaglichkeit</span>
-          <h3>Flächenheizungen</h3>
-          <p>Fußboden-, Wand- und Deckenheizungen arbeiten mit niedrigsten Systemtemperaturen – ideal für Wärmepumpe und Brennwerttechnik, mit spürbar angenehmerem Raumklima.</p>
-          <ul><li>Fußbodenheizung</li><li>Wand- &amp; Deckenheizung</li><li>Betonkernaktivierung</li></ul>
-        </div>
-      </article>
+    <div class="svc-row reveal">
+      <span class="no">01</span>
+      <h3>Wärmepumpen</h3>
+      <p>Rund 75 % der Energie kostenlos aus der Umwelt, geheizt ganz ohne Flamme – Wärme und Warmwasser rund um die Uhr. Preislich mit einer Ölheizung vergleichbar, für Neubau, Sanierung und Umrüster.</p>
+      <ul><li>Erdwärme</li><li>Grundwasser</li><li>Luft</li><li>Massiv-Absorber</li></ul>
+    </div>
+    <div class="svc-row reveal">
+      <span class="no">02</span>
+      <h3>Photovoltaik &amp; Solarthermie</h3>
+      <p>Strom und Wärme direkt vom eigenen Dach – geplant und installiert von speziell ausgebildeten Solarteuren.</p>
+      <ul><li>Photovoltaik</li><li>Solarthermie</li></ul>
+    </div>
+    <div class="svc-row reveal">
+      <span class="no">03</span>
+      <h3>Pellets, Scheitholz &amp; BHKW</h3>
+      <p>Heizen mit Holz oder Strom und Wärme aus Eigenproduktion mit dem Senertec Dachs – die wichtige Säule im Klimaschutz, Ihr Kraftwerk für zuhause.</p>
+      <ul><li>Pelletsheizung</li><li>Scheitholz</li><li>BHKW</li></ul>
+    </div>
+    <div class="svc-row reveal">
+      <span class="no">04</span>
+      <h3>Flächenheizungen</h3>
+      <p>Fußboden-, Wand- und Deckenheizung sowie Betonkernaktivierung: niedrigste Systemtemperaturen, höhere Strahlungswärme, spürbar besseres Raumklima.</p>
+      <ul><li>Fußboden</li><li>Wand &amp; Decke</li><li>Betonkern</li></ul>
+    </div>
+    <div class="svc-row reveal">
+      <span class="no">05</span>
+      <h3>Brennwert, Klima &amp; mehr</h3>
+      <p>Gas-/Öl-Brennwerttechnik, Klimatechnik, Eisfreihaltung und der Energiesparcheck durch unsere Spezialisten – damit keine Kilowattstunde verschenkt wird.</p>
+      <ul><li>Brennwert</li><li>Klima</li><li>Energiesparcheck</li></ul>
     </div>
   </section>
 
-  <!-- WISSEN: NIEDERTEMPERATUR -->
   <section class="know">
     <div class="wrap">
       <div class="sec-head">
@@ -99,63 +99,57 @@
         <p class="reveal">Alternative Heiztechnik braucht niedrigste Systemtemperaturen – je niedriger der Vorlauf, desto effizienter die Anlage.</p>
       </div>
       <div class="know-grid">
-        <div class="k-card reveal">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="9"/></svg></span>
+        <div class="k-item reveal">
           <h3>Effizienz der Wärmepumpe</h3>
-          <p>Eine Vorlauftemperatur von 50 °C reduziert die Leistungszahl um rund 30 % – von 4,5 auf 3,2. Das heißt: 30 % mehr Stromverbrauch. Flächenheizungen mit 30 °C Vorlauf holen das Maximum heraus.</p>
+          <p>Eine Vorlauftemperatur von 50 °C reduziert die Leistungszahl um rund 30 % – von 4,5 auf 3,2. Das heißt: 30 % mehr Strom. Flächenheizungen mit 30 °C Vorlauf holen das Maximum heraus.</p>
         </div>
-        <div class="k-card reveal">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+        <div class="k-item reveal">
           <h3>Kleinere Pufferspeicher</h3>
           <p>Ein Speicher, der bis 30 °C entladen werden darf, braucht nur das halbe Volumen eines 50-°C-Speichers – und verliert deutlich weniger Wärme an die Umgebung.</p>
         </div>
-        <div class="k-card reveal">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2v4a6 6 0 0 0 8 5.7V6a4 4 0 0 0-8-4zM6 22c4-2 8-2 12 0"/></svg></span>
+        <div class="k-item reveal">
           <h3>Brennwerttechnik</h3>
           <p>Öl-, Gas- und Pellets-Brennwerttechnik nutzt die Kondensationswärme des Rauchgases – auch hier gilt: Je niedriger die Systemtemperatur, desto besser der Brennwerteffekt.</p>
         </div>
-        <div class="k-card reveal">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 3v9l6-3"/></svg></span>
+        <div class="k-item reveal">
           <h3>Behagliches Raumklima</h3>
-          <p>Flächenheizungen haben höhere Strahlungsanteile als Heizkörper: weniger Luftbewegung, gleichmäßigere Temperierung – die Raumtemperatur kann spürbar gesenkt werden. Das spart zusätzlich Energie.</p>
+          <p>Flächenheizungen strahlen Wärme, statt Luft zu bewegen – gleichmäßiger temperierte Räume, spürbar absenkbare Raumtemperatur, zusätzliche Energieersparnis.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FRAUNHOFER BAND -->
-  <section class="band">
-    <div class="band-grid wrap">
+  <section class="chapter">
+    <div class="chapter-grid wrap">
       <div>
         <span class="eyebrow on-dark reveal">Bewiesen im Feldtest</span>
-        <h2 class="reveal">Unsere Anlagen im <span>Fraunhofer-Feldtest.</span></h2>
-        <p class="reveal">Wir haben am Wärmepumpen-Feldtest des Fraunhofer-Instituts für Solare Energiesysteme ISE teilgenommen – über 100 Anlagen verschiedenster Hersteller wurden dabei anhand der Jahresarbeitszahl verglichen.</p>
-        <p class="reveal"><strong>Warum unsere Anlagen dabei so gut abschneiden?</strong> Ein paar kleine Geheimnisse erklären wir Ihnen gerne im persönlichen Gespräch.</p>
+        <h2 class="reveal">Unsere Anlagen im <span class="rot">Fraunhofer-Feldtest.</span></h2>
+        <p class="reveal">Beim Wärmepumpen-Feldtest des Fraunhofer-Instituts für Solare Energiesysteme ISE wurden über 100 Anlagen verschiedenster Hersteller anhand der Jahresarbeitszahl verglichen – unsere Anlage erreichte eine <strong>JAZ von 4,63</strong>.</p>
+        <p class="reveal"><strong>Warum unsere Anlagen so gut abschneiden?</strong> Ein paar kleine Geheimnisse erklären wir Ihnen gerne im persönlichen Gespräch.</p>
         <div class="seal reveal"><b>◆</b> Teilnehmer am Fraunhofer-ISE-Wärmepumpen-Feldtest</div>
-        <div class="band-facts reveal">
-          <div class="f"><b>100+</b><span>Anlagen im Vergleich</span></div>
-          <div class="f"><b>JAZ</b><span>Jahresarbeitszahl als Maßstab</span></div>
-          <div class="f"><b>ISE</b><span>Fraunhofer-Institut</span></div>
+        <div class="chapter-facts reveal">
+          <div class="f"><b><i><span class="num" data-to="4.63" data-dec="2">0</span></i></b><span>Jahresarbeitszahl</span></div>
+          <div class="f"><b><span class="num" data-to="100" data-suffix="+">0</span></b><span>Anlagen im Vergleich</span></div>
+          <div class="f"><b><span class="num" data-to="75" data-suffix="&thinsp;%">0</span></b><span>Energie aus der Umwelt</span></div>
         </div>
       </div>
-      <div class="band-media ph reveal">
-        <img src="img/solar.jpg" alt="Energietechnik von Elektro Schaible" loading="lazy">
+      <div class="chapter-media ph reveal-img">
+        <img src="img/solar.jpg" data-slot="solar" alt="Solaranlage auf einem Hausdach in der Abendsonne" loading="lazy">
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
   <section class="cta">
     <div class="cta-inner wrap">
       <div>
-        <h2 class="reveal">Welche Heizung passt zu Ihrem Haus?</h2>
+        <h2 class="reveal">Welche Heizung passt zu <span class="rot">Ihrem Haus?</span></h2>
         <p class="reveal">Wir beraten Sie unverbindlich und individuell – natürlich auch bei Ihnen vor Ort.</p>
       </div>
       <div class="cta-actions reveal">
-        <a href="kontakt.html" class="btn btn-primary">Beratung anfragen
+        <a href="kontakt.html" class="btn btn-red">Beratung anfragen
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a href="tel:+4970561234" class="btn btn-light">07056 1234</a>
+        <a href="tel:+4970561234" class="btn btn-outline-w">07056 1234</a>
       </div>
     </div>
   </section>
@@ -164,10 +158,10 @@
 
 <footer class="footer">
   <div class="wrap">
+    <div class="footer-mark"><span class="e">elektro</span> <span class="s">Schaible</span></div>
     <div class="footer-top">
       <div class="footer-brand">
-        <div class="fname">elektro <span class="s">SCHAIBLE</span> GmbH</div>
-        <p>Elektro, Heizung und Sanitär aus Gechingen – mit Schwerpunkt umweltfreundliche Energietechnik: Wärmepumpen, Photovoltaik, Solar und Pellets. Seit über 50 Jahren.</p>
+        <p>Haustechnik komplett aus einer Hand: Elektro, Wärme und Sanitär aus Gechingen – mit Schwerpunkt umweltfreundliche Energietechnik. Seit über 50 Jahren.</p>
       </div>
       <div class="footer-cols">
         <div class="footer-col">

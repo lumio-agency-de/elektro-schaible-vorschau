@@ -4,17 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Über uns – Elektro Schaible GmbH Gechingen</title>
-<meta name="description" content="Seit über 50 Jahren in Gechingen: Elektro Schaible GmbH – Meisterbetrieb für Elektro, Heizung und Sanitär mit Solarteuren, Heizungsbaumeistern und Wärmepumpentechnikern.">
+<meta name="description" content="Seit über 50 Jahren in Gechingen: Elektro Schaible GmbH – Meisterbetrieb für Elektro, Heizung und Sanitär. Das Team um Doppelmeister Claus Schaible, Ausstellung und Ausbildung.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0d36e0">
+<meta name="theme-color" content="#d40f14">
 <link rel="icon" href="img/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="nav solid" id="nav">
   <a class="brand" href="index.html" aria-label="Elektro Schaible Startseite">
-    <img src="img/mark.svg" alt="" class="mark" width="40" height="40">
+    <img src="img/mark.svg" alt="" class="mark" width="36" height="36">
     <span class="bname"><span class="e">elektro</span> <span class="s">Schaible</span><small>Elektro · Heizung · Sanitär</small></span>
   </a>
   <nav class="nav-links" id="navLinks" aria-label="Hauptnavigation">
@@ -33,65 +34,99 @@
 
 <main id="top">
 
-  <!-- PAGE-HERO -->
   <section class="page-hero">
     <div class="hero-bg ph" data-parallax="0.12">
-      <img src="img/ueberuns-hero.jpg" alt="Das Team von Elektro Schaible in Gechingen" fetchpriority="high">
+      <img src="img/ueberuns-hero.jpg" data-slot="ueberuns-hero" alt="Der Betrieb von Elektro Schaible in Gechingen im Abendlicht" fetchpriority="high">
     </div>
     <div class="hero-inner">
       <span class="eyebrow on-dark reveal">Über uns</span>
-      <h1 class="reveal">Über 50 Jahre unter Strom.</h1>
-      <p class="hero-sub reveal">Vom Elektrobetrieb zum Komplettanbieter für Elektro, Wärme und Sanitär – geführt von Claus Schaible, verwurzelt in Gechingen.</p>
+      <h1>
+        <span class="line"><span>Über 50 Jahre</span></span>
+        <span class="line"><span>unter <span class="rot">Strom.</span></span></span>
+      </h1>
+      <p class="hero-sub reveal" data-stagger="2">Vom Elektrobetrieb zum Komplettanbieter für Elektro, Wärme und Sanitär – geführt von Claus Schaible, verwurzelt in Gechingen.</p>
     </div>
   </section>
 
-  <!-- BETRIEB -->
-  <section class="about">
-    <div class="about-grid wrap">
-      <div class="about-media ph reveal">
-        <img src="img/beratung.jpg" alt="Persönliche Beratung bei Elektro Schaible" loading="lazy">
-      </div>
-      <div class="about-copy">
+  <section class="feature wrap">
+    <div class="feature-grid flip">
+      <div class="f-copy">
         <span class="eyebrow reveal">Der Betrieb</span>
-        <h2 class="reveal">Erfahrung, die man spürt.</h2>
-        <p class="reveal">Unser Betrieb besteht seit über 50 Jahren. Seitdem wachsen wir mit unseren Aufgaben: <strong>Haus- und Industrietechnik, Lichttechnik, Einbauküchen, Elektrogeräte, Kundendienst und Zentralstaubsauger</strong> – dazu Telekommunikations-, Sat- und Netzwerktechnik, fachgerecht installiert und betreut.</p>
+        <h2 class="reveal">Erfahrung, die man <span class="rot">spürt.</span></h2>
+        <p class="reveal">Unser Betrieb besteht seit über 50 Jahren. Seitdem wachsen wir mit unseren Aufgaben: Haus- und Industrietechnik, Lichttechnik, Einbauküchen, Elektrogeräte, Kundendienst und Zentralstaubsauger – dazu Telekommunikations-, Sat- und Netzwerktechnik.</p>
         <p class="reveal">Unser absolutes Steckenpferd ist die <strong>umweltfreundliche Energietechnik</strong>: Wärmepumpen, Photovoltaik, Pelletsheizungen und Solaranlagen. Und seit langem gehören auch Bäder und Wellnessbereiche zu unserem Leistungsspektrum.</p>
-        <div class="vals">
-          <div class="v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><div><b>50+ Jahre</b><span>gewachsene Erfahrung</span></div></div>
-          <div class="v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><div><b>Fachteam</b><span>Solarteure, Heizungsbaumeister, Wärmepumpentechniker</span></div></div>
-          <div class="v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><div><b>3 Gewerke</b><span>Elektro, Wärme, Sanitär</span></div></div>
-          <div class="v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><div><b>Regional</b><span>Gechingen &amp; Kreis Calw</span></div></div>
+        <p class="reveal">Perfektion ist unsere Stärke – für alle Kunden gleichermaßen. Beraten wird immer persönlich, gerne auch bei Ihnen vor Ort.</p>
+      </div>
+      <div class="f-media ph reveal-img">
+        <img src="img/beratung.jpg" data-slot="beratung" alt="Persönliche Beratung bei Elektro Schaible" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="team wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow reveal">Das Team</span>
+        <h2 class="reveal">Sechs Fachleute. Ein Anspruch.</h2>
+      </div>
+      <p class="reveal">Meister, Solarteure, Bus-Spezialisten – jedes Gewerk mit eigener Fachkraft.</p>
+    </div>
+    <div class="team-row lead reveal">
+      <b>Claus Schaible</b>
+      <span>Geschäftsführer · Elektromeister &amp; Sanitär- und Heizungsmeister, Solarteur, Wärmepumpenspezialist</span>
+    </div>
+    <div class="team-row reveal">
+      <b>Karl-Heinz Schaible</b>
+      <span>Obermonteur, EIB-Fachkraft, EDV-Vernetzung</span>
+    </div>
+    <div class="team-row reveal">
+      <b>Armin Rottmann</b>
+      <span>Obermonteur, Kundendienst, Solarteur, LCN-Spezialist, Pelletsheizung</span>
+    </div>
+    <div class="team-row reveal">
+      <b>Kevin Burkhardt</b>
+      <span>Monteur, EIB/KNX-Fachkraft, LCN-Fachkraft</span>
+    </div>
+    <div class="team-row reveal">
+      <b>Arton Gashi</b>
+      <span>Sanitär- und Heizungsmonteur, Kundendienst</span>
+    </div>
+    <div class="team-row reveal">
+      <b>Bozena Wengschick</b>
+      <span>Ausstellungsraum, Büro, Buchhaltung</span>
+    </div>
+  </section>
+
+  <section class="chapter">
+    <div class="chapter-grid wrap">
+      <div>
+        <span class="eyebrow on-dark reveal">Nachwuchs</span>
+        <h2 class="reveal">Wir bilden <span class="rot">aus.</span></h2>
+        <p class="reveal">Elektroinstallateur, Zentralheizungs- und Lüftungsbauer, Solarteur (Weiterbildung) und Bürokaufmann/-frau – wer Haustechnik von Grund auf lernen will, ist bei uns richtig.</p>
+        <p class="reveal">Bewerbungen an: <strong>Elektro Schaible GmbH, z. Hd. Herrn Claus Schaible, Robert-Bosch-Str. 1, 75391 Gechingen</strong></p>
+        <div class="chapter-facts reveal">
+          <div class="f"><b>4</b><span>Ausbildungsberufe</span></div>
+          <div class="f"><b>3</b><span>Gewerke im Haus</span></div>
+          <div class="f"><b>1</b><span>Team</span></div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- INTRO-ARTIGES STATEMENT -->
-  <section class="intro wrap">
-    <div class="intro-grid">
-      <div>
-        <span class="eyebrow reveal">Unser Anspruch</span>
-        <p class="big reveal">Perfektion ist unsere Stärke – <b>für alle Kunden gleichermaßen.</b></p>
-      </div>
-      <div class="intro-side">
-        <p class="reveal">Unser Team plant Ihre Wünsche unter Berücksichtigung der gegebenen Umstände wie Standort und Materialvorgaben in Ihr Vorhaben ein. Die Qualität der maßgefertigten Lösungen ist dabei oberstes Gebot – und beraten wird immer persönlich, gerne auch bei Ihnen vor Ort.</p>
-        <p class="reveal">Mit einer Heizungsanlage vom Schaible-Team schonen Sie nicht nur die Umwelt, sondern auch Ihren Geldbeutel. Mit dem gesparten Geld können Sie beruhigt in den Urlaub fahren.</p>
+      <div class="chapter-media ph reveal-img">
+        <img src="img/handwerk.jpg" data-slot="handwerk" alt="Fachkraft von Elektro Schaible bei der Installation" loading="lazy">
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
   <section class="cta">
     <div class="cta-inner wrap">
       <div>
-        <h2 class="reveal">Lernen Sie uns kennen.</h2>
-        <p class="reveal">Besuchen Sie unseren Elektroladen in Gechingen oder vereinbaren Sie einen Beratungstermin.</p>
+        <h2 class="reveal">Lernen Sie uns <span class="rot">kennen.</span></h2>
+        <p class="reveal">Besuchen Sie unsere Ausstellung in Gechingen oder vereinbaren Sie einen Beratungstermin.</p>
       </div>
       <div class="cta-actions reveal">
-        <a href="kontakt.html" class="btn btn-primary">Kontakt aufnehmen
+        <a href="kontakt.html" class="btn btn-red">Kontakt aufnehmen
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a href="tel:+4970561234" class="btn btn-light">07056 1234</a>
+        <a href="tel:+4970561234" class="btn btn-outline-w">07056 1234</a>
       </div>
     </div>
   </section>
@@ -100,10 +135,10 @@
 
 <footer class="footer">
   <div class="wrap">
+    <div class="footer-mark"><span class="e">elektro</span> <span class="s">Schaible</span></div>
     <div class="footer-top">
       <div class="footer-brand">
-        <div class="fname">elektro <span class="s">SCHAIBLE</span> GmbH</div>
-        <p>Elektro, Heizung und Sanitär aus Gechingen – mit Schwerpunkt umweltfreundliche Energietechnik: Wärmepumpen, Photovoltaik, Solar und Pellets. Seit über 50 Jahren.</p>
+        <p>Haustechnik komplett aus einer Hand: Elektro, Wärme und Sanitär aus Gechingen – mit Schwerpunkt umweltfreundliche Energietechnik. Seit über 50 Jahren.</p>
       </div>
       <div class="footer-cols">
         <div class="footer-col">

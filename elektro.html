@@ -4,17 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Elektrotechnik – Elektro Schaible GmbH Gechingen</title>
-<meta name="description" content="Elektroinstallation für Haus und Industrie, Lichttechnik, Netzwerk- und Sat-Anlagen, Alarmanlagen und E-Check – Elektro Schaible GmbH, Meisterbetrieb in Gechingen.">
+<meta name="description" content="Haus- und Industrietechnik, Lichtsysteme, EIB/KNX- und LCN-Bussysteme, Netzwerk, Alarmanlagen und E-Check – Elektro Schaible GmbH, Meisterbetrieb in Gechingen.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0d36e0">
+<meta name="theme-color" content="#d40f14">
 <link rel="icon" href="img/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="nav solid" id="nav">
   <a class="brand" href="index.html" aria-label="Elektro Schaible Startseite">
-    <img src="img/mark.svg" alt="" class="mark" width="40" height="40">
+    <img src="img/mark.svg" alt="" class="mark" width="36" height="36">
     <span class="bname"><span class="e">elektro</span> <span class="s">Schaible</span><small>Elektro · Heizung · Sanitär</small></span>
   </a>
   <nav class="nav-links" id="navLinks" aria-label="Hauptnavigation">
@@ -33,20 +34,21 @@
 
 <main id="top">
 
-  <!-- PAGE-HERO -->
   <section class="page-hero">
     <div class="hero-bg ph" data-parallax="0.12">
-      <img src="img/elektro-hero.jpg" alt="Sauber verdrahteter moderner Verteilerschrank" fetchpriority="high">
+      <img src="img/elektro-hero.jpg" data-slot="elektro-hero" alt="Sauber verdrahteter moderner Verteilerschrank" fetchpriority="high">
     </div>
     <div class="hero-inner">
-      <span class="eyebrow on-dark reveal">Gewerk Elektro</span>
-      <h1 class="reveal">Elektrotechnik für Haus &amp; Betrieb.</h1>
-      <p class="hero-sub reveal">Von der Hausinstallation bis zur Industrietechnik – geplant, installiert und betreut von einem Team, das seit über 50 Jahren unter Strom steht.</p>
+      <span class="eyebrow on-dark reveal">Gewerk 01 · Elektro</span>
+      <h1>
+        <span class="line"><span>Elektrotechnik für</span></span>
+        <span class="line"><span>Haus &amp; <span class="rot">Betrieb.</span></span></span>
+      </h1>
+      <p class="hero-sub reveal" data-stagger="2">Von der Hausinstallation bis zur Industrietechnik – geplant, installiert und betreut von einem Team, das seit über 50 Jahren unter Strom steht.</p>
     </div>
   </section>
 
-  <!-- LEISTUNGEN -->
-  <section class="services wrap">
+  <section class="svc-sec wrap">
     <div class="sec-head">
       <div>
         <span class="eyebrow reveal">Leistungen</span>
@@ -55,71 +57,74 @@
       <p class="reveal">Alles fachgerecht installiert und betreut – für Privat wie für Gewerbe und Industrie.</p>
     </div>
 
-    <div class="svc-grid">
-      <article class="svc feature reveal">
-        <div class="svc-img ph"><img src="img/handwerk.jpg" alt="Elektriker bei der fachgerechten Installation" loading="lazy"></div>
-        <div class="svc-body">
-          <span class="svc-tag">Kernkompetenz</span>
-          <h3>Haus- &amp; Industrietechnik</h3>
-          <p>Komplette Elektroinstallation im Neubau, bei der Sanierung und im laufenden Betrieb: Verteilungen, Beleuchtung, Kraftstrom, Außenanlagen – normgerecht und sauber ausgeführt, für Wohnhaus wie Produktionshalle.</p>
-          <ul><li>Neubau &amp; Altbausanierung</li><li>Industrieinstallation</li><li>Lichttechnik</li><li>Außenanlagen</li></ul>
-        </div>
-      </article>
-
-      <article class="svc reveal">
-        <div class="svc-img ph"><img src="img/laden.jpg" alt="Netzwerk- und Kommunikationstechnik" loading="lazy"></div>
-        <div class="svc-body">
-          <span class="svc-tag">Kommunikation</span>
-          <h3>Netzwerk, Telefon &amp; Sat</h3>
-          <p>Wir beraten Sie bei der Wahl Ihrer Telekommunikations- und Sat-Anlage, installieren Ihr Heim- oder Firmennetzwerk und betreuen Ihre Anlage fachgerecht weiter.</p>
-          <ul><li>Netzwerktechnik</li><li>Sat-Anlagen</li><li>Telefonanlagen</li></ul>
-        </div>
-      </article>
-
-      <article class="svc reveal">
-        <div class="svc-img ph"><img src="img/elektro-hero.jpg" alt="Sicherheitstechnik und Prüfung" loading="lazy"></div>
-        <div class="svc-body">
-          <span class="svc-tag">Sicherheit</span>
-          <h3>Alarmanlagen &amp; E-Check</h3>
-          <p>Alarmanlagen für Haus und Betrieb sowie der regelmäßige E-Check Ihrer Elektroinstallation – damit alles zuverlässig und sicher läuft.</p>
-          <ul><li>Alarmanlagen</li><li>E-Check</li><li>Kundendienst</li></ul>
-        </div>
-      </article>
+    <div class="svc-row reveal">
+      <span class="no">01</span>
+      <h3>Haus- &amp; Industrietechnik</h3>
+      <p>Komplette Elektroinstallation im Neubau, bei der Altbausanierung und im laufenden Betrieb – Verteilungen, Kraftstrom, Außenanlagen. Normgerecht und sauber, für Wohnhaus wie Produktionshalle.</p>
+      <ul><li>Neubau</li><li>Altbausanierung</li><li>Industrie</li></ul>
+    </div>
+    <div class="svc-row reveal">
+      <span class="no">02</span>
+      <h3>Intelligente Gebäudetechnik</h3>
+      <p>EIB/KNX- und LCN-Bussysteme vom zertifizierten Fachmann: Licht, Beschattung und Haustechnik intelligent gesteuert – dazu biologische Elektroinstallation für sensible Bereiche.</p>
+      <ul><li>EIB/KNX</li><li>LCN</li><li>Bio-Installation</li></ul>
+    </div>
+    <div class="svc-row reveal">
+      <span class="no">03</span>
+      <h3>Lichtsysteme</h3>
+      <p>Die effektive Beleuchtung für Büro, Produktionsstätte und Zuhause – geplant von Beratern, die Licht als Handwerk verstehen.</p>
+      <ul><li>Büro</li><li>Produktion</li><li>Wohnen</li></ul>
+    </div>
+    <div class="svc-row reveal">
+      <span class="no">04</span>
+      <h3>Netzwerk, Telefon &amp; Sat</h3>
+      <p>Wir beraten Sie bei der Wahl Ihrer Telekommunikations- und Sat-Anlage, bauen Ihr Heim- oder Firmennetzwerk auf und betreuen die Anlage fachgerecht weiter.</p>
+      <ul><li>Netzwerktechnik</li><li>Sat</li><li>Telefon</li></ul>
+    </div>
+    <div class="svc-row reveal">
+      <span class="no">05</span>
+      <h3>Alarmanlagen &amp; E-Check</h3>
+      <p>Sichern Sie Ihr Heim vor ungebetenen Besuchern – Alarmanlagen vom Fachmann. Und der E-Check verschafft Sicherheit: Unser Elektromeister prüft nach DIN und erstellt ein qualifiziertes Gutachten.</p>
+      <ul><li>Alarmanlagen</li><li>E-Check nach DIN</li></ul>
+    </div>
+    <div class="svc-row reveal">
+      <span class="no">06</span>
+      <h3>Elektrogeräte &amp; Kundendienst</h3>
+      <p>Elektrogeräte aller bekannten Marken, Einbaugeräte nach Maß und Bausätze – inklusive Installation und Kundendienst. Ein bei uns gekauftes Gerät wechselt nicht nur den Besitzer.</p>
+      <ul><li>Markengeräte</li><li>Einbauservice</li><li>Bausätze</li></ul>
     </div>
   </section>
 
-  <!-- ELEKTROLADEN -->
-  <section class="band">
-    <div class="band-grid wrap">
+  <section class="chapter">
+    <div class="chapter-grid wrap">
       <div>
         <span class="eyebrow on-dark reveal">Vor Ort in Gechingen</span>
-        <h2 class="reveal">Der <span>Elektroladen</span> – Fachberatung inklusive.</h2>
-        <p class="reveal">In unserem Elektroladen in Gechingen bekommen Sie noch echte Fachberatung: Elektrogeräte, Einbauküchen, Zentralstaubsauger und Zubehör – <strong>zu Preisen, die den großen Sonderangeboten locker das Wasser reichen.</strong></p>
-        <p class="reveal">Und wenn ein Gerät einmal streikt: Unser Kundendienst ist zur Stelle.</p>
-        <div class="band-facts reveal">
+        <h2 class="reveal">Ausstellung &amp; <span class="rot">Fachberatung.</span></h2>
+        <p class="reveal">Besuchen Sie unsere Ausstellung und den Schauraum in Gechingen: Elektrogeräte der führenden Hersteller, Einbauküchen, Zentralstaubsauger – <strong>zu Preisen, die den großen Sonderangeboten locker das Wasser reichen.</strong></p>
+        <p class="reveal">Gemeinsam mit unseren Fachberatern verschaffen Sie sich einen Überblick über Qualität, Service und Preis.</p>
+        <div class="chapter-facts reveal">
           <div class="f"><b>1:1</b><span>persönliche Beratung</span></div>
           <div class="f"><b>Top</b><span>Preise vor Ort</span></div>
           <div class="f"><b>Service</b><span>Kundendienst inklusive</span></div>
         </div>
       </div>
-      <div class="band-media ph reveal">
-        <img src="img/laden.jpg" alt="Der Elektroladen von Elektro Schaible in Gechingen" loading="lazy">
+      <div class="chapter-media ph reveal-img">
+        <img src="img/laden.jpg" data-slot="laden" alt="Ausstellung von Elektro Schaible in Gechingen" loading="lazy">
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
   <section class="cta">
     <div class="cta-inner wrap">
       <div>
-        <h2 class="reveal">Ihr Elektro-Projekt in guten Händen.</h2>
+        <h2 class="reveal">Ihr Elektro-Projekt in <span class="rot">guten Händen.</span></h2>
         <p class="reveal">Rufen Sie an oder schreiben Sie uns – wir beraten Sie gerne, auch bei Ihnen vor Ort.</p>
       </div>
       <div class="cta-actions reveal">
-        <a href="kontakt.html" class="btn btn-primary">Anfrage senden
+        <a href="kontakt.html" class="btn btn-red">Anfrage senden
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a href="tel:+4970561234" class="btn btn-light">07056 1234</a>
+        <a href="tel:+4970561234" class="btn btn-outline-w">07056 1234</a>
       </div>
     </div>
   </section>
@@ -128,10 +133,10 @@
 
 <footer class="footer">
   <div class="wrap">
+    <div class="footer-mark"><span class="e">elektro</span> <span class="s">Schaible</span></div>
     <div class="footer-top">
       <div class="footer-brand">
-        <div class="fname">elektro <span class="s">SCHAIBLE</span> GmbH</div>
-        <p>Elektro, Heizung und Sanitär aus Gechingen – mit Schwerpunkt umweltfreundliche Energietechnik: Wärmepumpen, Photovoltaik, Solar und Pellets. Seit über 50 Jahren.</p>
+        <p>Haustechnik komplett aus einer Hand: Elektro, Wärme und Sanitär aus Gechingen – mit Schwerpunkt umweltfreundliche Energietechnik. Seit über 50 Jahren.</p>
       </div>
       <div class="footer-cols">
         <div class="footer-col">

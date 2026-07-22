@@ -4,17 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kontakt – Elektro Schaible GmbH Gechingen</title>
-<meta name="description" content="Kontakt zur Elektro Schaible GmbH: Robert-Bosch-Straße 1, 75391 Gechingen. Telefon 07056 1234, info@elektro-schaible.de – wir beraten Sie gerne, auch vor Ort.">
+<meta name="description" content="Kontakt zur Elektro Schaible GmbH: Robert-Bosch-Straße 1, 75391 Gechingen. Telefon 07056 1234 – 24-h-Notdienst Heizung, auch an Feiertagen.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0d36e0">
+<meta name="theme-color" content="#d40f14">
 <link rel="icon" href="img/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="nav solid" id="nav">
   <a class="brand" href="index.html" aria-label="Elektro Schaible Startseite">
-    <img src="img/mark.svg" alt="" class="mark" width="40" height="40">
+    <img src="img/mark.svg" alt="" class="mark" width="36" height="36">
     <span class="bname"><span class="e">elektro</span> <span class="s">Schaible</span><small>Elektro · Heizung · Sanitär</small></span>
   </a>
   <nav class="nav-links" id="navLinks" aria-label="Hauptnavigation">
@@ -33,30 +34,17 @@
 
 <main id="top" class="page-plain">
 
-  <!-- KONTAKT -->
   <section class="contact wrap">
     <div class="contact-grid">
       <div>
         <span class="eyebrow reveal">Kontakt</span>
         <h2 class="reveal">Sprechen wir über Ihr Projekt.</h2>
-        <p class="contact-lead reveal">Ob neue Heizung, Elektroinstallation oder Traumbad – melden Sie sich, wir beraten Sie persönlich. Natürlich auch bei Ihnen vor Ort.</p>
+        <p class="contact-lead reveal">Ob neue Heizung, Elektroinstallation oder Traumbad – melden Sie sich, wir beraten Sie persönlich. Im Betrieb, in der Ausstellung oder bei Ihnen zu Hause.</p>
         <div class="contact-list reveal">
-          <div class="contact-row">
-            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span>
-            <div><b>Telefon</b><a href="tel:+4970561234">07056 1234</a></div>
-          </div>
-          <div class="contact-row">
-            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
-            <div><b>E-Mail</b><a href="mailto:info@elektro-schaible.de">info@elektro-schaible.de</a></div>
-          </div>
-          <div class="contact-row">
-            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
-            <div><b>Adresse</b><p>Robert-Bosch-Straße 1, 75391 Gechingen</p></div>
-          </div>
-          <div class="contact-row">
-            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2v6l4 4-4 4v6M18 2v6l-4 4 4 4v6M6 2h12M6 22h12"/></svg></span>
-            <div><b>Fax</b><p>07056 96215</p></div>
-          </div>
+          <div class="contact-row"><b>Telefon</b><a href="tel:+4970561234">07056 1234</a></div>
+          <div class="contact-row"><b>E-Mail</b><a href="mailto:info@elektro-schaible.de">info@elektro-schaible.de</a></div>
+          <div class="contact-row"><b>Adresse</b><p>Robert-Bosch-Straße 1, 75391 Gechingen</p></div>
+          <div class="contact-row"><b>Fax</b><p>07056 96215</p></div>
         </div>
       </div>
 
@@ -73,7 +61,7 @@
         </div>
         <div class="field"><label for="betreff">Betreff</label><input id="betreff" name="betreff" type="text"></div>
         <div class="field"><label for="nachricht">Ihre Nachricht</label><textarea id="nachricht" name="nachricht"></textarea></div>
-        <button type="submit" class="btn btn-primary">Absenden
+        <button type="submit" class="btn btn-red">Absenden
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </button>
         <p class="form-note" id="formNote">Mit dem Absenden stimmen Sie der Verarbeitung Ihrer Angaben zur Bearbeitung der Anfrage zu (siehe Datenschutz).</p>
@@ -81,14 +69,28 @@
     </div>
   </section>
 
+  <section class="notdienst">
+    <div class="nd-inner wrap">
+      <div>
+        <span class="k reveal">Notfall? Eine Nummer.</span>
+        <h2 class="reveal">24-Stunden-Kundendienst Heizung.</h2>
+        <p class="reveal">Auch an Feiertagen. Und bei Störungen an Waschmaschine, Trockner oder Backofen ist unser Großgeräte-Kundendienst schnellstmöglich zur Stelle.</p>
+      </div>
+      <a href="tel:+4970561234" class="nd-phone reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        <span>07056 1234<small>Notfall-Hotline · Tag &amp; Nacht</small></span>
+      </a>
+    </div>
+  </section>
+
 </main>
 
 <footer class="footer">
   <div class="wrap">
+    <div class="footer-mark"><span class="e">elektro</span> <span class="s">Schaible</span></div>
     <div class="footer-top">
       <div class="footer-brand">
-        <div class="fname">elektro <span class="s">SCHAIBLE</span> GmbH</div>
-        <p>Elektro, Heizung und Sanitär aus Gechingen – mit Schwerpunkt umweltfreundliche Energietechnik: Wärmepumpen, Photovoltaik, Solar und Pellets. Seit über 50 Jahren.</p>
+        <p>Haustechnik komplett aus einer Hand: Elektro, Wärme und Sanitär aus Gechingen – mit Schwerpunkt umweltfreundliche Energietechnik. Seit über 50 Jahren.</p>
       </div>
       <div class="footer-cols">
         <div class="footer-col">
