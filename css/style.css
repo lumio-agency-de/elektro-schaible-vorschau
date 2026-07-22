@@ -146,7 +146,7 @@ body::after{content:"";position:fixed;inset:0;z-index:2000;pointer-events:none;o
   padding:0 var(--pad) clamp(1.6rem,3vh,2.6rem)}
 .hero .eyebrow{color:#fff;text-shadow:0 1px 16px rgba(0,0,0,.7)}
 .hero .eyebrow::before{background:var(--red-glow)}
-.hero h1{font-size:clamp(2.9rem,8.6vw,7.2rem);color:#fff;margin:1.2rem 0 1.3rem;text-shadow:0 2px 36px rgba(0,0,0,.4)}
+.hero h1{font-size:clamp(2.3rem,5.6vw,4.6rem);color:#fff;margin:1.1rem 0 1.2rem;text-shadow:0 2px 36px rgba(0,0,0,.4)}
 .hero h1 .rot{color:var(--red-glow)}
 .hero-sub{max-width:52ch;font-size:clamp(1rem,1.5vw,1.18rem);color:#efe9e3;font-weight:400;text-shadow:0 1px 16px rgba(0,0,0,.55)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.1rem}
@@ -290,7 +290,7 @@ body::after{content:"";position:fixed;inset:0;z-index:2000;pointer-events:none;o
   linear-gradient(to top,rgba(20,14,11,.95) 0%,rgba(20,14,11,.45) 48%,rgba(20,14,11,.3) 100%),
   radial-gradient(110% 70% at 18% 110%,rgba(212,15,20,.28),transparent 60%)}
 .page-hero .hero-inner{padding-bottom:clamp(2rem,5vh,3rem)}
-.page-hero h1{font-size:clamp(2.4rem,6vw,4.8rem);color:#fff;margin:1.1rem 0 .8rem}
+.page-hero h1{font-size:clamp(1.9rem,4.2vw,3.3rem);color:#fff;margin:1rem 0 .7rem}
 .page-hero .hero-sub{font-size:clamp(.98rem,1.4vw,1.12rem)}
 
 /* ============================================================ LEISTUNGS-ZEILEN (Unterseiten) */
@@ -346,21 +346,22 @@ body::after{content:"";position:fixed;inset:0;z-index:2000;pointer-events:none;o
 .cta p{color:#cfc4ba;margin-top:.8rem;max-width:46ch}
 .cta-actions{display:flex;gap:.9rem;flex-wrap:wrap}
 
-/* ============================================================ FOOTER */
-.footer{background:var(--coal);color:#fff;padding:clamp(4rem,9vh,6rem) 0 2rem;border-top:1px solid var(--line-d)}
-.footer-mark{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,7vw,5.5rem);letter-spacing:-.03em;line-height:1;margin-bottom:2.5rem}
-.footer-mark .e{color:#8d8379;font-weight:600}
-.footer-mark .s{color:var(--red-glow);text-transform:uppercase}
-.footer-top{display:flex;justify-content:space-between;gap:2.5rem;flex-wrap:wrap;padding-bottom:2.5rem;border-bottom:1px solid var(--line-d)}
-.footer-brand{max-width:36ch}
-.footer-brand p{color:#a89d92;font-size:.92rem}
-.footer-cols{display:flex;gap:clamp(2rem,6vw,4.5rem);flex-wrap:wrap}
-.footer-col h4{font-family:var(--display);font-weight:600;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:#8d8379;margin-bottom:1rem}
-.footer-col a,.footer-col p{display:block;color:#c4bab0;font-size:.92rem;margin-bottom:.55rem;transition:color .2s}
+/* ============================================================ FOOTER (clean & leise, Lumio-Stil) */
+.footer{background:var(--coal);color:#fff;padding:clamp(2.6rem,6vh,3.8rem) 0 1.4rem;border-top:1px solid var(--line-d)}
+.footer-top{display:flex;justify-content:space-between;gap:2.5rem;flex-wrap:wrap;padding-bottom:1.9rem;border-bottom:1px solid var(--line-d)}
+.footer-brand{max-width:30ch}
+.f-brand{margin-bottom:.8rem;gap:.55rem}
+.f-brand .mark{width:24px;height:auto}
+.f-brand .bname{font-size:.92rem}
+.f-brand .bname .e{color:#c4bab0;font-weight:600}
+.footer-brand p{color:#8d8379;font-size:.82rem;line-height:1.6}
+.footer-cols{display:flex;gap:clamp(1.8rem,4.5vw,3.5rem);flex-wrap:wrap}
+.footer-col h4{font-family:var(--display);font-weight:600;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:#7c7268;margin-bottom:.75rem}
+.footer-col a,.footer-col p{display:block;color:#b3a99f;font-size:.83rem;margin-bottom:.4rem;transition:color .2s}
 .footer-col a:hover{color:#fff}
-.footer-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.8rem;font-size:.78rem;color:#8d8379}
+.footer-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.3rem;font-size:.7rem;color:#7c7268}
 .footer-bottom .made{font-family:var(--display);font-weight:600}
-.footer-bottom a{color:#8d8379}.footer-bottom a:hover{color:var(--red-glow)}
+.footer-bottom a{color:#7c7268}.footer-bottom a:hover{color:var(--red-glow)}
 
 /* ---------- Mobile nav ---------- */
 @media(max-width:980px){
